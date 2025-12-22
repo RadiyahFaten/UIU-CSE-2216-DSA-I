@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/Workplace/UIU COURSE/TRIMESTER - 4/DSA-I LAB/Practice Problems/SORTING",
-      "program": "d:/Workplace/UIU COURSE/TRIMESTER - 4/DSA-I LAB/Practice Problems/SORTING/build/Debug/outDebug",
+      "cwd": "d:/Workplace/UIU COURSE/TRIMESTER - 4/DSA-I LAB/UIU-CSE-2216-DSA-I/Practice Problems/SORTING",
+      "program": "d:/Workplace/UIU COURSE/TRIMESTER - 4/DSA-I LAB/UIU-CSE-2216-DSA-I/Practice Problems/SORTING/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
