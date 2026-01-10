@@ -203,7 +203,7 @@ void deleteEndNode(Node* head) {
         previous = current;
         current = current -> next;
     }
-    if(previous != nullptr) {
+    if(previous) {
         previous->next = nullptr;
     }
     else {
@@ -219,7 +219,7 @@ void deleteFromMiddle(int value) {
 
     if(head == nullptr) cout << "Empty";
 
-    if(curr != nullptr && curr->data != value) {
+    while(curr != nullptr && curr->data != value) {
         prev = curr;
         curr = curr->next;
     }
@@ -246,6 +246,6 @@ void reverseLinkedList() {
         prev = curr; //moving prev forward
         curr = next; //moving curr to the next node with the address stored in next 
     } 
-    prev = head;
+    head = prev;
 }
 
